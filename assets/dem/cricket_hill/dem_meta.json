@@ -1,0 +1,26 @@
+{
+  "origin_lat": 37.4875,
+  "origin_lon": -76.30611,
+  "bbox_wgs84": [
+    -76.34,
+    37.46,
+    -76.26,
+    37.53
+  ],
+  "meters_per_pixel_x": 10.0,
+  "meters_per_pixel_z": 10.0,
+  "min_x": -3000.0,
+  "max_x": 4080.0,
+  "min_z": -3060.0,
+  "max_z": 4720.0,
+  "width": 709,
+  "height": 779,
+  "h_min": -0.11999999731779099,
+  "h_max": 4.63409948348999,
+  "sea_level_meters": -0.09000000357627869,
+  "exaggeration": 2.25,
+  "image": "heightmap.f32",
+  "format": "float32_row_major_z_then_x",
+  "axes": "+X east meters, +Z north meters from Fort Cricket Hill",
+  "attribution": "USGS 3DEP (public domain)"
+}

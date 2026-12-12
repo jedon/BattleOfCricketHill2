@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bar7k8jj8vr24"]
+
+[ext_resource type="Script" path="res://theaters/cricket_hill_1776/far_shore_settlement.gd" id="1_settlement"]
+
+[node name="FarShoreSettlement" type="Node3D"]
+script = ExtResource("1_settlement")

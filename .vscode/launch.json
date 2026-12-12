@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Play Cricket Hill (Voxel Godot)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}/scripts/run-game.ps1\"",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Godot Editor (Voxel)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}/scripts/run-game.ps1\" -Editor",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

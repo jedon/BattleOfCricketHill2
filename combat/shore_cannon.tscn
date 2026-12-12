@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgpme21378fc7"]
+
+[ext_resource type="Script" path="res://combat/weapon_station.gd" id="1_station"]
+[ext_resource type="PackedScene" path="res://assets/cannons/12_pound_cannon.glb" id="2_model"]
+
+[node name="ShoreCannon" type="Node3D"]
+script = ExtResource("1_station")
+kind = 1
+player_usable = true
+pound_rating = 12
+muzzle = NodePath("Muzzle")
+seat = NodePath("Seat")
+yaw_limit = 45.0
+pitch_limit = 15.0
+aim_lerp_speed = 3.0
+
+[node name="Model" parent="." instance=ExtResource("2_model")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+
+[node name="Muzzle" type="Marker3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.05, 2.6)
+
+[node name="Seat" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, -1.8)

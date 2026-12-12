@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://theaters/cricket_hill_1776/trees/bark.jpg" id="1_bark"]
+[ext_resource type="Texture2D" path="res://theaters/cricket_hill_1776/trees/bark_normal.png" id="2_norm"]
+
+[resource]
+cull_mode = 1
+albedo_color = Color(0.72, 0.62, 0.48, 1)
+albedo_texture = ExtResource("1_bark")
+roughness = 0.95
+normal_enabled = true
+normal_scale = -1.1
+normal_texture = ExtResource("2_norm")

@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://c4weaponstation01"]
+
+[ext_resource type="Script" path="res://combat/weapon_station.gd" id="1_weapon_station"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_carriage"]
+size = Vector3(1.2, 0.5, 0.8)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_barrel"]
+top_radius = 0.12
+bottom_radius = 0.15
+height = 1.4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_carriage"]
+albedo_color = Color(0.35, 0.22, 0.12, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_barrel"]
+albedo_color = Color(0.2, 0.2, 0.22, 1)
+
+[node name="WeaponStation" type="Node3D"]
+script = ExtResource("1_weapon_station")
+kind = 1
+muzzle = NodePath("Muzzle")
+
+[node name="Carriage" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+mesh = SubResource("BoxMesh_carriage")
+surface_material_override/0 = SubResource("StandardMaterial3D_carriage")
+
+[node name="Barrel" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0.75, -0.85)
+mesh = SubResource("CylinderMesh_barrel")
+surface_material_override/0 = SubResource("StandardMaterial3D_barrel")
+
+[node name="Muzzle" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -1.55)

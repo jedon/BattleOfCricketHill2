@@ -175,7 +175,7 @@ Prefer **glTF (.glb)**, meters, Y-up. Systems expose sockets / scenes so art can
 
 | Item | Choice |
 |------|--------|
-| Engine | Godot **4.6** |
+| Engine | Godot **4.7** |
 | Language | GDScript |
 | Terrain | Terrain3D (addon) + real DEM, exaggerated Y |
 | Water | Gameidea stylized water shader |

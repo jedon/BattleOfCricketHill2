@@ -1,0 +1,5 @@
+{
+  "godotTools.editorPath.godot4": "${workspaceFolder}/tools/godot-voxel/godot.windows.editor.x86_64.exe",
+  "godotTools.editor.version": "4",
+  "godotTools.gdscriptLSP.headless": true
+}

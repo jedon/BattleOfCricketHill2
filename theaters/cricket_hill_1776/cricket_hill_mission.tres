@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MissionResource" load_steps=2 format=3 uid="uid://cmission1776cricket"]
+
+[ext_resource type="Script" path="res://core/mission_resource.gd" id="1_mission_script"]
+
+[resource]
+script = ExtResource("1_mission_script")
+mission_id = &"cricket_hill_1776"
+display_name = "Battle of Cricket Hill — Gwynn's Island Anchorage"
+ships_to_abandon_for_win = 5
+defeat_when_all_batteries_destroyed = true
