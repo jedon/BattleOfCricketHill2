@@ -1,0 +1,61 @@
+[gd_scene load_steps=11 format=3 uid="uid://bboatmedium01"]
+
+[ext_resource type="Script" path="res://actors/ship_root.gd" id="1_ship_root"]
+[ext_resource type="Script" path="res://core/boat_motion.gd" id="2_boat_motion"]
+[ext_resource type="Script" path="res://core/damageable.gd" id="3_damageable"]
+[ext_resource type="Script" path="res://core/morale_component.gd" id="4_morale"]
+[ext_resource type="Script" path="res://combat/hit_zone.gd" id="5_hit_zone"]
+[ext_resource type="Script" path="res://ai/ship_agent.gd" id="7_ship_agent"]
+[ext_resource type="Script" path="res://actors/procedural_hull.gd" id="8_hull"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(2.9, 2.4, 9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hull"]
+size = Vector3(2.9, 2.4, 8.5)
+
+[node name="BoatMedium" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_ship_root")
+
+[node name="BoatMotion" type="Node" parent="."]
+script = ExtResource("2_boat_motion")
+max_speed = 14.0
+acceleration = 3.0
+visual = NodePath("../Visuals")
+
+[node name="Damageable" type="Node" parent="."]
+script = ExtResource("3_damageable")
+max_hull = 40.0
+current_hull = 40.0
+
+[node name="MoraleComponent" type="Node" parent="."]
+script = ExtResource("4_morale")
+break_threshold = 40.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Visuals" type="Node3D" parent="."]
+script = ExtResource("8_hull")
+size_class = 1
+
+[node name="HitZones" type="Node3D" parent="."]
+
+[node name="HullZone" type="Area3D" parent="HitZones"]
+collision_layer = 16
+collision_mask = 8
+monitoring = true
+monitorable = true
+script = ExtResource("5_hit_zone")
+zone_type = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HitZones/HullZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+shape = SubResource("BoxShape3D_hull")
+
+[node name="ShipAgent" type="Node" parent="."]
+script = ExtResource("7_ship_agent")
+combat_range = 80.0

@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://c7militianpc01"]
+
+[ext_resource type="Script" path="res://ai/land_npc_agent.gd" id="1_land_agent"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.6
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_body"]
+radius = 0.35
+height = 1.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uniform"]
+albedo_color = Color(0.35, 0.42, 0.3, 1)
+
+[node name="MilitiaNpc" type="CharacterBody3D" groups=["militia"]]
+collision_layer = 2
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("CapsuleMesh_body")
+surface_material_override/0 = SubResource("StandardMaterial3D_uniform")
+
+[node name="LandNpcAgent" type="Node" parent="."]
+script = ExtResource("1_land_agent")

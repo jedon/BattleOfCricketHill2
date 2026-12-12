@@ -7,6 +7,19 @@ export_presets.cfg
 data_*/
 # Brainstorm / local
 .superpowers/
+tmp/
+.venv-dem/
+assets/dem/cricket_hill/_raw/
+# Large local engine binary (see tools/godot-voxel/README.md)
+tools/godot-voxel/*.exe
+tools/godot-voxel/*.dll
+tools/godot-voxel/*.pdb
+
+# Local run logs
+.godot_run_monitor.log
+.godot_run_monitor.log.err
+/tmp-*.txt
+
 # OS
 Thumbs.db
 Desktop.ini

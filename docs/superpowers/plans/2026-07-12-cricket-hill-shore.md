@@ -6,7 +6,7 @@
 
 **Architecture:** Modular `core` / `combat` / `ai` / `actors` / `ui` + `theaters/cricket_hill_1776`. See `docs/superpowers/specs/2026-07-12-cricket-hill-shore-design.md`.
 
-**Tech Stack:** Godot 4.6, GDScript, Terrain3D (optional addon stub), Gameidea water shader, Gameidea-style boat motion.
+**Tech Stack:** Godot 4.7, GDScript, Terrain3D (optional addon stub), Gameidea water shader, Gameidea-style boat motion.
 
 **Spec:** `docs/superpowers/specs/2026-07-12-cricket-hill-shore-design.md`
 

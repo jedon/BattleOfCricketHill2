@@ -1,0 +1,31 @@
+Masts / Sails for 1:700 and 1:1000 scale Age of Sail ships
+-----------------------------------------------
+https://www.wargaming3d.com/vendor/simon-mann/
+
+A free set of combined masts and sails for 1:700 scale model ships. Includes 1st and 2nd rate, 3rd rate, 4th rate, 5th rate, 6th rate and unrated models. Also has 1st/2nd and 3rd rate resin printable sails resized to 1:1000 for Sails of Glory
+
+Includes both resin and fdm printable versions.
+
+Resin print versions (1:700 / 1:1000):
+These require metal rods cutting and inserting to the bottom most section and the bowsprit to add significant strength to the models. I use 18 gauge swg (not awg) florists wire (1.2mm) but any wire with a diameter of between 1.2 to 1.5mm should be fine. Also note that resin shrinkage tolerances can vary based on exposure and curing so results can vary. For the Sails of Glory versions about 1mm wire should work.
+
+FDM print versions (1:700):
+These contain masts and sails split down the middle to allow support free printing. Once complete they will need to be glued together. If you have a slightly flattened first layer on your print then this may need to be sanded down when the sides are glued together.
+
+All statistics for existing models and compatability with the masts and sails are at:
+https://docs.google.com/spreadsheets/d/1zLoWgP0a287N46fg1kaLqCYSYVfA7HA4ui0SulOTXhI/edit?fbclid=IwAR3OGMK71AfkQ0X6FnVvO0tEpWKTgK-4klcMnv1tIMfHlW-6gefcjn5vjF8#gid=0
+
+Details include:
+- name
+- guns
+- nationality
+- number built
+- model version
+- sails to use
+- full mast lengths
+- resin rod lengths required
+- link to the product page
+
+A free selection of 1:700 scale ships boats to either mount on the model, towed behind or used for other means can also be found at:
+https://www.wargaming3d.com/product/ships-boats-in-multiple-configurations-single-stacked-and-with-crew/
+

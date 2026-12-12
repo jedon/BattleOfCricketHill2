@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dnfgb7jfw8jnj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_whitewash"]
+albedo_color = Color(0.85, 0.84, 0.78, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_body"]
+size = Vector3(6, 4, 5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_roof"]
+albedo_color = Color(0.25, 0.22, 0.18, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="BoxMesh_roof"]
+size = Vector3(7, 1.2, 6)
+
+[node name="PeriodHouse" type="Node3D"]
+
+[node name="Body" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("BoxMesh_body")
+surface_material_override/0 = SubResource("StandardMaterial3D_whitewash")
+
+[node name="Roof" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4, 0)
+mesh = SubResource("BoxMesh_roof")
+surface_material_override/0 = SubResource("StandardMaterial3D_roof")

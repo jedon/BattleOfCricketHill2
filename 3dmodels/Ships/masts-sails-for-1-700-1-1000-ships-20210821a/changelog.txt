@@ -1,0 +1,4 @@
+Changelog
+---------
+21/08/2021 - Version 2 - Added 1-1000 resized versions of the 1st and 3rd rates for Sails of Glory models
+06/08/2020 - Version 1 - Inital packaged version
